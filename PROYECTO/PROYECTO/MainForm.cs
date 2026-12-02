@@ -49,8 +49,12 @@ namespace PROYECTO
 			{
 				MessageBox.Show("Usuario o contraseña incorrectos.", "Error de acceso", MessageBoxButtons.OK, MessageBoxIcon.Error);
 				txtContraseña.Clear(); 
-				txtUsuario.Focus(); 
-			}			
+				txtUsuario.Focus();				
+			}
+		Form1 programa1 = new Form1();
+			this.Hide();
+			programa1.ShowDialog();
+			this.Show();			
 		}
 	}
 }
