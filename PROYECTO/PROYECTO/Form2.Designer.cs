@@ -72,76 +72,85 @@ namespace PROYECTO
 			// lblCodigo
 			// 
 			this.lblCodigo.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.lblCodigo.Location = new System.Drawing.Point(13, 257);
+			this.lblCodigo.Location = new System.Drawing.Point(266, 666);
+			this.lblCodigo.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.lblCodigo.Name = "lblCodigo";
-			this.lblCodigo.Size = new System.Drawing.Size(100, 23);
+			this.lblCodigo.Size = new System.Drawing.Size(133, 28);
 			this.lblCodigo.TabIndex = 0;
 			this.lblCodigo.Text = "Código:";
 			// 
 			// txtCodigo
 			// 
-			this.txtCodigo.Location = new System.Drawing.Point(101, 259);
+			this.txtCodigo.Location = new System.Drawing.Point(355, 670);
+			this.txtCodigo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.txtCodigo.Name = "txtCodigo";
-			this.txtCodigo.Size = new System.Drawing.Size(152, 20);
+			this.txtCodigo.Size = new System.Drawing.Size(201, 22);
 			this.txtCodigo.TabIndex = 1;
 			// 
 			// lblNombre
 			// 
 			this.lblNombre.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.lblNombre.Location = new System.Drawing.Point(12, 293);
+			this.lblNombre.Location = new System.Drawing.Point(266, 728);
+			this.lblNombre.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.lblNombre.Name = "lblNombre";
-			this.lblNombre.Size = new System.Drawing.Size(100, 23);
+			this.lblNombre.Size = new System.Drawing.Size(133, 28);
 			this.lblNombre.TabIndex = 2;
 			this.lblNombre.Text = "Nombre:";
 			// 
 			// txtNombre
 			// 
-			this.txtNombre.Location = new System.Drawing.Point(101, 285);
+			this.txtNombre.Location = new System.Drawing.Point(361, 732);
+			this.txtNombre.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.txtNombre.Name = "txtNombre";
-			this.txtNombre.Size = new System.Drawing.Size(152, 20);
+			this.txtNombre.Size = new System.Drawing.Size(201, 22);
 			this.txtNombre.TabIndex = 3;
 			// 
 			// lblPrecio
 			// 
 			this.lblPrecio.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.lblPrecio.Location = new System.Drawing.Point(12, 325);
+			this.lblPrecio.Location = new System.Drawing.Point(266, 782);
+			this.lblPrecio.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.lblPrecio.Name = "lblPrecio";
-			this.lblPrecio.Size = new System.Drawing.Size(100, 23);
+			this.lblPrecio.Size = new System.Drawing.Size(133, 28);
 			this.lblPrecio.TabIndex = 4;
 			this.lblPrecio.Text = "Precio:";
 			// 
 			// txtPrecio
 			// 
-			this.txtPrecio.Location = new System.Drawing.Point(101, 319);
+			this.txtPrecio.Location = new System.Drawing.Point(361, 785);
+			this.txtPrecio.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.txtPrecio.Name = "txtPrecio";
-			this.txtPrecio.Size = new System.Drawing.Size(152, 20);
+			this.txtPrecio.Size = new System.Drawing.Size(201, 22);
 			this.txtPrecio.TabIndex = 5;
 			this.txtPrecio.TextChanged += new System.EventHandler(this.TxtPrecioTextChanged);
 			// 
 			// pbCocacola
 			// 
 			this.pbCocacola.Image = ((System.Drawing.Image)(resources.GetObject("pbCocacola.Image")));
-			this.pbCocacola.Location = new System.Drawing.Point(13, 10);
+			this.pbCocacola.Location = new System.Drawing.Point(17, 11);
+			this.pbCocacola.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.pbCocacola.Name = "pbCocacola";
-			this.pbCocacola.Size = new System.Drawing.Size(110, 110);
+			this.pbCocacola.Size = new System.Drawing.Size(180, 180);
 			this.pbCocacola.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
 			this.pbCocacola.TabIndex = 6;
 			this.pbCocacola.TabStop = false;
 			// 
 			// btnAgregar
 			// 
-			this.btnAgregar.Location = new System.Drawing.Point(271, 257);
+			this.btnAgregar.Location = new System.Drawing.Point(2, 666);
+			this.btnAgregar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.btnAgregar.Name = "btnAgregar";
-			this.btnAgregar.Size = new System.Drawing.Size(146, 83);
+			this.btnAgregar.Size = new System.Drawing.Size(256, 168);
 			this.btnAgregar.TabIndex = 8;
 			this.btnAgregar.Text = "Agregar";
 			this.btnAgregar.UseVisualStyleBackColor = true;
 			// 
 			// btnEliminar
 			// 
-			this.btnEliminar.Location = new System.Drawing.Point(437, 257);
+			this.btnEliminar.Location = new System.Drawing.Point(583, 666);
+			this.btnEliminar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.btnEliminar.Name = "btnEliminar";
-			this.btnEliminar.Size = new System.Drawing.Size(208, 82);
+			this.btnEliminar.Size = new System.Drawing.Size(277, 168);
 			this.btnEliminar.TabIndex = 9;
 			this.btnEliminar.Text = "Eliminar";
 			this.btnEliminar.UseVisualStyleBackColor = true;
@@ -149,17 +158,19 @@ namespace PROYECTO
 			// dgvProductos
 			// 
 			this.dgvProductos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.dgvProductos.Location = new System.Drawing.Point(651, 9);
+			this.dgvProductos.Location = new System.Drawing.Point(868, 11);
+			this.dgvProductos.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.dgvProductos.Name = "dgvProductos";
-			this.dgvProductos.Size = new System.Drawing.Size(624, 339);
+			this.dgvProductos.Size = new System.Drawing.Size(832, 830);
 			this.dgvProductos.TabIndex = 10;
 			// 
 			// pbLeche
 			// 
 			this.pbLeche.Image = ((System.Drawing.Image)(resources.GetObject("pbLeche.Image")));
-			this.pbLeche.Location = new System.Drawing.Point(13, 126);
+			this.pbLeche.Location = new System.Drawing.Point(134, 230);
+			this.pbLeche.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.pbLeche.Name = "pbLeche";
-			this.pbLeche.Size = new System.Drawing.Size(110, 110);
+			this.pbLeche.Size = new System.Drawing.Size(180, 180);
 			this.pbLeche.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
 			this.pbLeche.TabIndex = 11;
 			this.pbLeche.TabStop = false;
@@ -167,9 +178,10 @@ namespace PROYECTO
 			// pbSabritas
 			// 
 			this.pbSabritas.Image = ((System.Drawing.Image)(resources.GetObject("pbSabritas.Image")));
-			this.pbSabritas.Location = new System.Drawing.Point(271, 10);
+			this.pbSabritas.Location = new System.Drawing.Point(445, 11);
+			this.pbSabritas.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.pbSabritas.Name = "pbSabritas";
-			this.pbSabritas.Size = new System.Drawing.Size(110, 110);
+			this.pbSabritas.Size = new System.Drawing.Size(180, 180);
 			this.pbSabritas.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
 			this.pbSabritas.TabIndex = 12;
 			this.pbSabritas.TabStop = false;
@@ -177,9 +189,10 @@ namespace PROYECTO
 			// pbMaruchan
 			// 
 			this.pbMaruchan.Image = ((System.Drawing.Image)(resources.GetObject("pbMaruchan.Image")));
-			this.pbMaruchan.Location = new System.Drawing.Point(143, 10);
+			this.pbMaruchan.Location = new System.Drawing.Point(234, 11);
+			this.pbMaruchan.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.pbMaruchan.Name = "pbMaruchan";
-			this.pbMaruchan.Size = new System.Drawing.Size(110, 110);
+			this.pbMaruchan.Size = new System.Drawing.Size(180, 180);
 			this.pbMaruchan.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
 			this.pbMaruchan.TabIndex = 13;
 			this.pbMaruchan.TabStop = false;
@@ -187,9 +200,10 @@ namespace PROYECTO
 			// pbAgua
 			// 
 			this.pbAgua.Image = ((System.Drawing.Image)(resources.GetObject("pbAgua.Image")));
-			this.pbAgua.Location = new System.Drawing.Point(400, 9);
+			this.pbAgua.Location = new System.Drawing.Point(657, 11);
+			this.pbAgua.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.pbAgua.Name = "pbAgua";
-			this.pbAgua.Size = new System.Drawing.Size(110, 110);
+			this.pbAgua.Size = new System.Drawing.Size(180, 180);
 			this.pbAgua.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
 			this.pbAgua.TabIndex = 14;
 			this.pbAgua.TabStop = false;
@@ -197,9 +211,10 @@ namespace PROYECTO
 			// pbGalletas
 			// 
 			this.pbGalletas.Image = ((System.Drawing.Image)(resources.GetObject("pbGalletas.Image")));
-			this.pbGalletas.Location = new System.Drawing.Point(143, 126);
+			this.pbGalletas.Location = new System.Drawing.Point(17, 453);
+			this.pbGalletas.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.pbGalletas.Name = "pbGalletas";
-			this.pbGalletas.Size = new System.Drawing.Size(110, 110);
+			this.pbGalletas.Size = new System.Drawing.Size(180, 180);
 			this.pbGalletas.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
 			this.pbGalletas.TabIndex = 15;
 			this.pbGalletas.TabStop = false;
@@ -207,9 +222,10 @@ namespace PROYECTO
 			// pbJugo
 			// 
 			this.pbJugo.Image = ((System.Drawing.Image)(resources.GetObject("pbJugo.Image")));
-			this.pbJugo.Location = new System.Drawing.Point(535, 137);
+			this.pbJugo.Location = new System.Drawing.Point(657, 453);
+			this.pbJugo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.pbJugo.Name = "pbJugo";
-			this.pbJugo.Size = new System.Drawing.Size(110, 110);
+			this.pbJugo.Size = new System.Drawing.Size(180, 180);
 			this.pbJugo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
 			this.pbJugo.TabIndex = 16;
 			this.pbJugo.TabStop = false;
@@ -217,9 +233,10 @@ namespace PROYECTO
 			// pbCereal
 			// 
 			this.pbCereal.Image = ((System.Drawing.Image)(resources.GetObject("pbCereal.Image")));
-			this.pbCereal.Location = new System.Drawing.Point(271, 126);
+			this.pbCereal.Location = new System.Drawing.Point(234, 453);
+			this.pbCereal.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.pbCereal.Name = "pbCereal";
-			this.pbCereal.Size = new System.Drawing.Size(110, 110);
+			this.pbCereal.Size = new System.Drawing.Size(180, 180);
 			this.pbCereal.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
 			this.pbCereal.TabIndex = 17;
 			this.pbCereal.TabStop = false;
@@ -227,9 +244,10 @@ namespace PROYECTO
 			// pbTortillas
 			// 
 			this.pbTortillas.Image = ((System.Drawing.Image)(resources.GetObject("pbTortillas.Image")));
-			this.pbTortillas.Location = new System.Drawing.Point(400, 128);
+			this.pbTortillas.Location = new System.Drawing.Point(445, 453);
+			this.pbTortillas.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.pbTortillas.Name = "pbTortillas";
-			this.pbTortillas.Size = new System.Drawing.Size(110, 110);
+			this.pbTortillas.Size = new System.Drawing.Size(180, 180);
 			this.pbTortillas.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
 			this.pbTortillas.TabIndex = 19;
 			this.pbTortillas.TabStop = false;
@@ -237,18 +255,19 @@ namespace PROYECTO
 			// pbCerveza
 			// 
 			this.pbCerveza.Image = ((System.Drawing.Image)(resources.GetObject("pbCerveza.Image")));
-			this.pbCerveza.Location = new System.Drawing.Point(535, 12);
+			this.pbCerveza.Location = new System.Drawing.Point(554, 230);
+			this.pbCerveza.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.pbCerveza.Name = "pbCerveza";
-			this.pbCerveza.Size = new System.Drawing.Size(110, 110);
+			this.pbCerveza.Size = new System.Drawing.Size(180, 180);
 			this.pbCerveza.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
 			this.pbCerveza.TabIndex = 20;
 			this.pbCerveza.TabStop = false;
 			// 
 			// Form2
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(1287, 594);
+			this.ClientSize = new System.Drawing.Size(1859, 865);
 			this.Controls.Add(this.pbCerveza);
 			this.Controls.Add(this.pbTortillas);
 			this.Controls.Add(this.pbCereal);
@@ -268,6 +287,7 @@ namespace PROYECTO
 			this.Controls.Add(this.lblNombre);
 			this.Controls.Add(this.txtCodigo);
 			this.Controls.Add(this.lblCodigo);
+			this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.Name = "Form2";
 			this.Text = "Form2";
 			((System.ComponentModel.ISupportInitialize)(this.pbCocacola)).EndInit();
@@ -283,6 +303,7 @@ namespace PROYECTO
 			((System.ComponentModel.ISupportInitialize)(this.pbCerveza)).EndInit();
 			this.ResumeLayout(false);
 			this.PerformLayout();
+
 		}
 		private System.Windows.Forms.PictureBox pbCerveza;
 		private System.Windows.Forms.PictureBox pbTortillas;
